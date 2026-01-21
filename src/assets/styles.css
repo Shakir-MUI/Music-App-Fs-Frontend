@@ -1,0 +1,145 @@
+:root {
+  --accent: linear-gradient(90deg, #7b2ff7, #f107a3);
+  --text-light: #e6eef8;
+  --text-muted: #94a3b8;
+  --bg-dark: #0f1724;
+  --card-bg: rgba(255, 255, 255, 0.04);
+}
+
+/* Global */
+body {
+  background: var(--bg-dark);
+  color: var(--text-light);
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Make ALL text light */
+*, h1, h2, h3, h4, h5, h6, p, span, strong, small, label {
+  color: var(--text-light) !important;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(0, 0, 0, 0.4) !important;
+  backdrop-filter: blur(10px);
+}
+.navbar-brand {
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+/* Links in navbar */
+.nav-link {
+  color: var(--text-light) !important;
+}
+.nav-link:hover {
+  color: #ffffffcc !important;
+}
+
+/* Buttons */
+.btn-outline-light {
+  color: var(--text-light) !important;
+  border-color: var(--text-light) !important;
+}
+.btn-outline-light:hover {
+  background: var(--text-light) !important;
+  color: #000 !important;
+}
+
+.btn-primary {
+  background: var(--accent) !important;
+  border: none !important;
+}
+.btn-outline-primary {
+  color: var(--text-light) !important;
+  border-color: #7b2ff7 !important;
+}
+.btn-outline-primary:hover {
+  background: #7b2ff7 !important;
+  color: #fff !important;
+}
+
+/* Cards */
+.card {
+  background: var(--card-bg) !important;
+  border: none !important;
+  color: var(--text-light) !important;
+}
+
+/* Song card */
+.song-card {
+  transition: transform 0.12s ease;
+  background: rgba(255,255,255,0.05) !important;
+}
+.song-card:hover {
+  transform: translateY(-4px);
+}
+.song-card .card-title {
+  color: var(--text-light) !important;
+}
+.song-card .card-text {
+  color: var(--text-muted) !important;
+}
+
+/* Player Card */
+.player-card {
+  background: rgba(255, 255, 255, 0.05) !important;
+  color: var(--text-light) !important;
+}
+
+/* Auth Pages */
+.auth-card .card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02)) !important;
+}
+
+/* Input fields */
+.form-control {
+  background: rgba(255,255,255,0.06) !important;
+  border: 1px solid rgba(255,255,255,0.2) !important;
+  color: var(--text-light) !important;
+}
+.form-control::placeholder {
+  color: #b3b3b3 !important;
+}
+
+/* Fix select text, textarea, etc */
+input, textarea, select {
+  color: var(--text-light) !important;
+}
+
+/* Preformatted lyrics */
+pre {
+  white-space: pre-wrap;
+  color: #dbeafe !important;
+  font-size: 14px;
+}
+
+/* Category Buttons */
+.btn-group .btn {
+  color: var(--text-light) !important;
+}
+.btn-outline-secondary {
+  border-color: #64748b !important;
+}
+.btn-outline-secondary:hover {
+  background: #64748b !important;
+  color: #fff !important;
+}
+.btn-primary {
+  background: var(--accent) !important;
+  color: #fff !important;
+}
+
+/* List group overrides */
+.list-group-item {
+  background: rgba(255,255,255,0.05) !important;
+  border: none !important;
+  color: var(--text-light) !important;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  transition: 0.12s ease;
+}
+
